@@ -10,5 +10,5 @@ Vimeo: https://vimeo.com/219401891 <br/>
 Tumblr: https://briefluminarynight.tumblr.com/ <br/>
 Flickr: https://www.flickr.com/photos/151174577@N08/34839317041/in/dateposted-public/ <br/>
 Instagram: https://www.instagram.com/renaultlarissa/ <br/>
-About.me:  <br/>
+About.me: https://about.me/larissarenault <br/>
 Twitter:  <br/>
